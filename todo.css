@@ -1,0 +1,123 @@
+.h1{
+    color: rgb(92, 225, 185);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    background-color: rgba(27, 56, 10, 0.5);
+}
+.inputs{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    min-width: 500px;
+
+}
+.taskInput{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 30px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        font-size: x-large;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.addTaskButton{
+    padding: 10px;
+    border-radius: 10px;     
+    border: none;
+    background-color: rgb(15, 48, 38);
+    color: white;
+    cursor: pointer;
+     width: 160%;
+     font-size: x-large;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     height: 70px;
+     border-radius: 30px;
+}
+.addTaskButton:hover{
+    background-color: rgb(26, 99, 77);
+    color: white;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+   
+}
+.deleteButton{
+    padding: 10px;
+    border-radius: 10px;     
+    border: none;
+    background-color: rgb(233, 4, 4);
+    color: white;
+    width: 110px;
+    height: 50px;
+    font-size: 120%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    cursor: pointer;
+   
+}
+.span{
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 5px;
+    font-weight: bolder;
+}
+.task-text {
+  font-weight: bold;
+  color: #fffafa;
+  margin-right: 10px;
+  font-size: 40px;
+  text-align: center;
+  margin-top: 1px;
+  margin-top: 8px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.date-text {
+    font-weight: bold;
+    color: #fffafa;
+    margin-right: 10px;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 8px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.inputss{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 2%;
+    width: 700px;
+    flex-direction: row;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.dateInput{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 30px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    font-size: x-large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}

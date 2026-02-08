@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To Do List</title>
+        <link rel="stylesheet" href="todo.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1 class="h1">To Do List</h1>
+            <div class="inputs">
+            <input type="text" class="taskInput" placeholder="Add a new task...">
+            <input type="date" class="dateInput">
+            <button class="addTaskButton" onclick="addTask()">Add Task</button>
+            </div>
+            <div class="list">
+                
+            </div>
+        </div>
+        <script>
+            let arr=[];
+           function addTask(){
+            let taskinput= document.querySelector('.taskInput').value;
+            list = document.querySelector('.list');
+            document.querySelector('.taskInput').value="";
+            arr.push(taskinput);
+            render();
+           }
+           function render(){
+            let val="";
+            let date=document.querySelector('.dateInput').value;
+            for(let i=0;i<arr.length;i++){
+            val += `
+            <div class="inputss">
+                <span class="task-text">${arr[i]}</span>
+                    <span class="date-text">${date}</span>
+                <button class="deleteButton" onclick="deleteTask(${i})">Delete</button>
+            </div>
+            `;
+           }
+           list.innerHTML=val;
+        }
+        function deleteTask(index){
+            arr.splice(index,1);
+            render();
+        }
+        </script>
+    </body>

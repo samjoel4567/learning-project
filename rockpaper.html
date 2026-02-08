@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+    <h1>Rock Paper Scissors Game</h1>
+    <button onclick="
+        let game=myComputer();
+        if(game==='paper'){
+           score.win++;
+            alert(`computer chose ${game} -you win \n win:${score.win} lose:${score.lose} draw:${score.draw}`)
+        
+    }
+        else if(game==='rock'){
+                score.lose++;
+             alert(`computer chose ${game}-you lose\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+        else{
+            score.draw++;
+            alert(`computer chose ${game}-draw\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+    ">scissor</button>
+    <button onclick="game('rock')">rock</button>
+    <button onclick="
+    game('paper')
+    ">paper</button>
+    <button onclick="
+    score.win=0;
+    score.lose=0;
+    score.draw=0;
+    localStorage.removeItem('store');
+    ">Reset</button>
+
+    <button onclick="alert(`win : ${score.win} , lose : ${score.lose} , draw : ${ score.draw}`)">Show result</button>
+    <script>
+        localStorage.getItem('store')?score=JSON.parse(localStorage.getItem('store')):score={win:0,lose:0,draw:0};
+        function game(name){
+            result ='';
+            let game=myComputer();
+            if(name==='rock'){
+                if(game==='scissor'){
+            score.win++;
+            alert(`computer chose ${game} -you win\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)
+        }
+        else if(game==='paper'){
+                score.lose++;
+            alert(`computer chose ${game}-you lose\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+        else{
+            score.draw++;
+            alert(`computer chose ${game}-draw\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+            }
+
+            else if(name==='paper'){
+                let game=myComputer();
+        if(game==='rock'){
+            score.win++;
+            alert(`computer chose ${game} -you win\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+        else if(game==='scissor'){
+                score.lose++;
+            alert(`computer chose ${game}-you lose\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+        else{
+            score.draw++;
+            alert(`computer chose ${game}-draw\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+            }
+
+        else{
+            let game=myComputer();
+        if(game==='paper'){
+            score.win++;
+            alert(`computer chose ${game} -you win\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+        else if(game==='rock'){
+                score.lose++;
+            alert(`computer chose ${game}-you lose\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)}
+        else{
+            score.draw++;
+            alert(`computer chose ${game}-draw\nwin:${score.win} lose:${score.lose} draw:${score.draw}`)
+        }
+        }
+
+        localStorage.setItem('store',JSON.stringify(score));
+    }
+
+        
+
+        function myComputer(){
+            let choices=['rock','paper','scissor'];
+            let randomIndex=Math.floor(Math.random()*3);
+            return choices[randomIndex];
+        }
+        
+    </script>
+    </body>
+</html>
